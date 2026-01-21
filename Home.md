@@ -6,4 +6,4 @@ Welcome to the Test-Repository wiki!
 ## Installation
 
 
-[[Page2]]
+[[Another Page]]
