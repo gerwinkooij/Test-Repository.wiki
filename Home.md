@@ -1,9 +1,8 @@
 Welcome to the Test-Repository wiki!
 
 
-[Go to Step 2: Run](#installation)
+[[File Parameters]]
 
-## Installation
+[[Query Parameters]]
 
-
-[[Another Page]]
+[[Transformation Parameters]]
