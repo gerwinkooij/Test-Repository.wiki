@@ -3,6 +3,6 @@ Welcome to the Test-Repository wiki!
 
 [[File Parameters]]
 
-[[Query Parameters]]
+[[Filter Parameters]]
 
 [[Transformation Parameters]]
