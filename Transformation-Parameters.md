@@ -1,3 +1,5 @@
+The transformation parameters drive how transform the raw, filtered data into more usable formats, if necessary. It allows you to do things, like grouping data, either into grouped rows or a matrix. You can also add derived columns using Python code, select a subset of columns to display, rename column, etc.
+
 |Parameter|Description|
 |---------|-----------|
 |Aggregation Columns|Which columns should be aggregated, default operation is sum. Use |<agg function> to use different aggregation operation|
