@@ -1,4 +1,4 @@
-The File Parameters are used to
+The File Parameters are used to determine the location of the data file and optionally which table or attribute to use for loading the dataframe. You can also pass cache instructions. It takes the following parameters.
 
 |Parameter|Description|
 |----|----|
