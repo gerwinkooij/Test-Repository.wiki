@@ -13,3 +13,8 @@ The following one-time setup configures your Excel application:
        <img width="400" height="170" alt="MacreSettings" src="https://github.com/user-attachments/assets/4597dcbb-25c0-46d5-b3c0-8143d751bb55" />
 
 ### Setting up Excel Workbook
+The easiest way to create a new interactive data viewer enabled workbook is to copy an existing one. To create one from scratch, do the following:
+1. Open a blank workbook in Excel
+2. Save as Excel Macro-Enabled Workbook (*.xlsm)
+3. Add xlwings as a VBA library: Alt-F11 -> Tools -> References, check xlwings.
+
