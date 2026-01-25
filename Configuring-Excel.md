@@ -9,6 +9,7 @@ The following one-time setup configures your Excel application:
    -  Interpreter: Full path to your Python executable (include Python.exe at the end)
    -  PYTHONPATH: Path to the src directory of the cloned repository on the local drive
    -  UDF Modules: interactive_data_vierwer_udf
-4.
+4. Enable "Trust access to the VBA object model": File -> Options -> Trust Center -> Trust Center Settings -> Macro Settings:
+       <img width="400" height="170" alt="MacreSettings" src="https://github.com/user-attachments/assets/4597dcbb-25c0-46d5-b3c0-8143d751bb55" />
 
-   
+### Setting up Excel Workbook
