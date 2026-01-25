@@ -9,8 +9,11 @@ The following one-time setup configures your Excel application:
    -  Interpreter: Full path to your Python executable (include Python.exe at the end)
    -  PYTHONPATH: Path to the src directory of the cloned repository on the local drive
    -  UDF Modules: interactive_data_vierwer_udf
-4. Enable "Trust access to the VBA object model": File -> Options -> Trust Center -> Trust Center Settings -> Macro Settings:
-       <img width="400" height="170" alt="MacreSettings" src="https://github.com/user-attachments/assets/4597dcbb-25c0-46d5-b3c0-8143d751bb55" />
+4. Enable **Trust access to the VBA object model** and **VBA Macros**:<BR>
+   File ->  Options -> Trust Center -> Trust Center Settings -> Macro Settings:<BR>
+   <img width="400" height="165" alt="MacroSettingsExcel" src="https://github.com/user-attachments/assets/2ce45b62-e013-4d52-83d7-16699736bef3" />
+
+       
 
 ### Setting up Excel Workbook
 The easiest way to create a new interactive data viewer enabled workbook is to copy an existing one. To create one from scratch, do the following:
