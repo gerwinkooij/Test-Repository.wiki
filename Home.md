@@ -1,5 +1,8 @@
-Welcome to the Test-Repository wiki!
+Welcome to the Interactive Data Viewer wiki!
 
+It contains the following sections:
+
+[[configuring Excel]]
 
 [[File Parameters]]
 
