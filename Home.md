@@ -2,7 +2,7 @@ Welcome to the Interactive Data Viewer wiki!
 
 It contains the following sections:
 
-[[configuring Excel]]
+[[Configuring Excel]]
 
 [[File Parameters]]
 
